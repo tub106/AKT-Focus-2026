@@ -7,7 +7,8 @@
     "secondary": "Acute asthma",
     "secondaryCode": "CKS",
     "secondaryUrl": "https://cks.nice.org.uk/",
-    "target": 30
+    "target": 30,
+    "historical": true
   },
   {
     "date": "2026-11-14",
@@ -17,7 +18,8 @@
     "secondary": "Diabetic foot",
     "secondaryCode": "NG19",
     "secondaryUrl": "https://www.nice.org.uk/guidance/ng19/chapter/recommendations",
-    "target": 55
+    "target": 55,
+    "historical": true
   },
   {
     "date": "2026-11-15",
@@ -27,7 +29,8 @@
     "secondary": "ARR RRR NNT statistics",
     "secondaryCode": "STATS",
     "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "target": 50
+    "target": 50,
+    "historical": true
   },
   {
     "date": "2026-11-16",
@@ -37,77 +40,8 @@
     "secondary": "Lipids and statins",
     "secondaryCode": "NG238",
     "secondaryUrl": "https://www.nice.org.uk/guidance/ng238/chapter/recommendations",
-    "target": 45
-  },
-  {
-    "date": "2026-11-17",
-    "primary": "Atrial fibrillation",
-    "primaryCode": "NG196",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng196/chapter/recommendations",
-    "secondary": "VTE and DOACs",
-    "secondaryCode": "NG158",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
-    "target": 45
-  },
-  {
-    "date": "2026-11-18",
-    "primary": "Heart failure",
-    "primaryCode": "NG106",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng106/chapter/recommendations",
-    "secondary": "Stable angina",
-    "secondaryCode": "CG126",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/cg126/chapter/recommendations",
-    "target": 30
-  },
-  {
-    "date": "2026-11-19",
-    "primary": "COPD",
-    "primaryCode": "NG115",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng115/chapter/recommendations",
-    "secondary": "Pneumonia",
-    "secondaryCode": "NG250",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations",
-    "target": 30
-  },
-  {
-    "date": "2026-11-20",
-    "primary": "Acute cough",
-    "primaryCode": "NG120",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng120/chapter/recommendations",
-    "secondary": "Antimicrobial stewardship",
-    "secondaryCode": "NG15",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng15/chapter/recommendations",
-    "target": 30
-  },
-  {
-    "date": "2026-11-21",
-    "primary": "Fever in under-5s",
-    "primaryCode": "NG143",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations",
-    "secondary": "Bronchiolitis",
-    "secondaryCode": "NG9",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations",
-    "target": 55
-  },
-  {
-    "date": "2026-11-22",
-    "primary": "Childhood sepsis",
-    "primaryCode": "NG254",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng254/chapter/recommendations",
-    "secondary": "Meningitis",
-    "secondaryCode": "NG240",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng240/chapter/recommendations",
-    "target": 50
-  },
-  {
-    "date": "2026-11-23",
-    "primary": "Depression",
-    "primaryCode": "NG222",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
-    "secondary": "Generalised anxiety",
-    "secondaryCode": "CG113",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/cg113/chapter/recommendations",
-    "target": 45
+    "target": 45,
+    "historical": true
   },
   {
     "date": "2026-11-24",
@@ -117,537 +51,1272 @@
     "secondary": "Heavy menstrual bleeding",
     "secondaryCode": "NG88",
     "secondaryUrl": "https://www.nice.org.uk/guidance/ng88/chapter/recommendations",
-    "target": 45
-  },
-  {
-    "date": "2026-11-25",
-    "primary": "Sensitivity and specificity",
-    "primaryCode": "STATS",
-    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "secondary": "PPV and NPV",
-    "secondaryCode": "STATS",
-    "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "target": 35
-  },
-  {
-    "date": "2026-11-26",
-    "primary": "Combined contraception and UKMEC",
-    "primaryCode": "FSRH",
-    "primaryUrl": "https://www.fsrh.org/",
-    "secondary": "Emergency contraception",
-    "secondaryCode": "FSRH",
-    "secondaryUrl": "https://www.fsrh.org/",
-    "target": 30
-  },
-  {
-    "date": "2026-11-27",
-    "primary": "Early pregnancy bleeding",
-    "primaryCode": "NG126",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng126/chapter/recommendations",
-    "secondary": "Gestational diabetes",
-    "secondaryCode": "NG3",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng3/chapter/recommendations",
-    "target": 30
-  },
-  {
-    "date": "2026-11-28",
-    "primary": "Stroke and TIA",
-    "primaryCode": "NG128",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng128/chapter/recommendations",
-    "secondary": "Migraine",
-    "secondaryCode": "CG150",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations",
-    "target": 55
-  },
-  {
-    "date": "2026-11-29",
-    "primary": "Two-week consolidation",
-    "primaryCode": "REVIEW",
-    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "secondary": "Prescribing interactions",
-    "secondaryCode": "BNF",
-    "secondaryUrl": "https://bnf.nice.org.uk/",
-    "target": 55
+    "target": 45,
+    "historical": true
   },
   {
     "date": "2026-11-30",
-    "primary": "Dyspepsia",
-    "primaryCode": "CG184",
-    "primaryUrl": "https://www.nice.org.uk/guidance/cg184/chapter/recommendations",
-    "secondary": "H. pylori",
-    "secondaryCode": "CKS",
-    "secondaryUrl": "https://cks.nice.org.uk/",
-    "target": 45
+    "primary": "Hypertension",
+    "primaryCode": "NG136",
+    "primaryUrl": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+    "secondary": "Lipids and statins",
+    "secondaryCode": "NG238",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/ng238/chapter/recommendations",
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Hypertension",
+        "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations"
+      },
+      {
+        "title": "Lipids and statins",
+        "url": "https://www.nice.org.uk/guidance/ng238/chapter/recommendations"
+      }
+    ],
+    "objectives": "BP diagnosis, standing BP targets, drug ladder; QRISK and statin monitoring",
+    "specialty": "Cardiovascular",
+    "optional": false,
+    "minutes": 90
   },
   {
     "date": "2026-12-01",
-    "primary": "Irritable bowel syndrome",
-    "primaryCode": "CG61",
-    "primaryUrl": "https://www.nice.org.uk/guidance/cg61/chapter/recommendations",
-    "secondary": "Coeliac disease",
-    "secondaryCode": "NG20",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng20/chapter/recommendations",
-    "target": 45
+    "primary": "Atrial fibrillation",
+    "primaryCode": "NG196",
+    "primaryUrl": "https://www.nice.org.uk/guidance/ng196/chapter/recommendations",
+    "secondary": "VTE and DOACs",
+    "secondaryCode": "NG158",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Atrial fibrillation",
+        "url": "https://www.nice.org.uk/guidance/ng196/chapter/recommendations"
+      },
+      {
+        "title": "VTE and DOACs",
+        "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations"
+      }
+    ],
+    "objectives": "CHA2DS2-VASc, ORBIT, anticoagulant dosing; Wells and VTE pathway; book AKT",
+    "specialty": "Cardiovascular",
+    "optional": false,
+    "minutes": 90
   },
   {
     "date": "2026-12-02",
-    "primary": "Ulcerative colitis",
-    "primaryCode": "NG130",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng130/chapter/recommendations",
-    "secondary": "Crohn's disease",
-    "secondaryCode": "NG129",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng129/chapter/recommendations",
-    "target": 30
+    "primary": "Heart failure",
+    "primaryCode": "NG106",
+    "primaryUrl": "https://www.nice.org.uk/guidance/ng106/chapter/recommendations",
+    "secondary": "Stable angina",
+    "secondaryCode": "CG126",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/cg126/chapter/recommendations",
+    "target": 20,
+    "extraLinks": [
+      {
+        "title": "Heart failure",
+        "url": "https://www.nice.org.uk/guidance/ng106/chapter/recommendations"
+      },
+      {
+        "title": "Stable angina",
+        "url": "https://www.nice.org.uk/guidance/cg126/chapter/recommendations"
+      }
+    ],
+    "objectives": "NT-proBNP referral, HF phenotypes and treatment; angina drugs",
+    "specialty": "Cardiovascular",
+    "optional": false,
+    "minutes": 45
   },
   {
     "date": "2026-12-03",
-    "primary": "Suspected cancer",
-    "primaryCode": "NG12",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations",
-    "secondary": "Breast and colorectal red flags",
-    "secondaryCode": "NG12",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations",
-    "target": 30
+    "primary": "COPD",
+    "primaryCode": "NG115",
+    "primaryUrl": "https://www.nice.org.uk/guidance/ng115/chapter/recommendations",
+    "secondary": "Pneumonia / Acute cough + Antimicrobial stewardship",
+    "secondaryCode": "NG250",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations",
+    "target": 20,
+    "extraLinks": [
+      {
+        "title": "COPD",
+        "url": "https://www.nice.org.uk/guidance/ng115/chapter/recommendations"
+      },
+      {
+        "title": "Pneumonia",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      },
+      {
+        "title": "Acute cough",
+        "url": "https://www.nice.org.uk/guidance/ng120/chapter/recommendations"
+      },
+      {
+        "title": "Antimicrobial stewardship",
+        "url": "https://www.nice.org.uk/guidance/ng15/chapter/recommendations"
+      }
+    ],
+    "objectives": "Spirometry, inhaler escalation, exacerbations, CRB65 and antibiotic indications",
+    "specialty": "Respiratory",
+    "optional": false,
+    "minutes": 45
   },
   {
     "date": "2026-12-04",
-    "primary": "Constipation",
-    "primaryCode": "CKS",
-    "primaryUrl": "https://cks.nice.org.uk/",
-    "secondary": "Acute and chronic diarrhoea",
-    "secondaryCode": "CKS",
-    "secondaryUrl": "https://cks.nice.org.uk/",
-    "target": 30
+    "primary": "Sensitivity and specificity",
+    "primaryCode": "STATS",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondary": "PPV and NPV / Research study designs + Bias and confounding",
+    "secondaryCode": "STATS",
+    "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "target": 20,
+    "extraLinks": [
+      {
+        "title": "Sensitivity and specificity",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "PPV and NPV",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "Research study designs",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "Bias and confounding",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      }
+    ],
+    "objectives": "2\u00d72 tables, predictive values, study design, bias and confounding",
+    "specialty": "Evidence-based practice",
+    "optional": false,
+    "minutes": 45
   },
   {
     "date": "2026-12-05",
-    "primary": "Thyroid disorders",
-    "primaryCode": "NG145",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations",
-    "secondary": "Adrenal insufficiency",
-    "secondaryCode": "NG243",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
-    "target": 55
+    "primary": "Fever in under-5s",
+    "primaryCode": "NG143",
+    "primaryUrl": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations",
+    "secondary": "Bronchiolitis / Childhood sepsis + Meningitis",
+    "secondaryCode": "NG9",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations",
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Fever in under-5s",
+        "url": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations"
+      },
+      {
+        "title": "Bronchiolitis",
+        "url": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations"
+      },
+      {
+        "title": "Childhood sepsis",
+        "url": "https://www.nice.org.uk/guidance/ng254/chapter/recommendations"
+      },
+      {
+        "title": "Meningitis",
+        "url": "https://www.nice.org.uk/guidance/ng240/chapter/recommendations"
+      }
+    ],
+    "objectives": "Fever traffic lights, bronchiolitis admission, sepsis and meningitis red flags",
+    "specialty": "Paediatrics",
+    "optional": false,
+    "minutes": 90
   },
   {
     "date": "2026-12-06",
-    "primary": "Research study designs",
-    "primaryCode": "STATS",
-    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "secondary": "Bias and confounding",
-    "secondaryCode": "STATS",
-    "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "target": 50
+    "primary": "Depression",
+    "primaryCode": "NG222",
+    "primaryUrl": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+    "secondary": "Generalised anxiety / Self-harm + Bipolar disorder",
+    "secondaryCode": "CG113",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/cg113/chapter/recommendations",
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Depression",
+        "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
+      },
+      {
+        "title": "Generalised anxiety",
+        "url": "https://www.nice.org.uk/guidance/cg113/chapter/recommendations"
+      },
+      {
+        "title": "Self-harm",
+        "url": "https://www.nice.org.uk/guidance/ng225/chapter/recommendations"
+      },
+      {
+        "title": "Bipolar disorder",
+        "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+      }
+    ],
+    "objectives": "Depression severity, SSRI monitoring, GAD, bipolar and self-harm",
+    "specialty": "Psychiatry",
+    "optional": false,
+    "minutes": 90
   },
   {
     "date": "2026-12-07",
-    "primary": "Chronic kidney disease",
-    "primaryCode": "NG203",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
-    "secondary": "Acute kidney injury",
-    "secondaryCode": "NG148",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng148/chapter/recommendations",
-    "target": 45
+    "primary": "Thyroid disorders",
+    "primaryCode": "NG145",
+    "primaryUrl": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations",
+    "secondary": "Adrenal insufficiency / Chronic kidney disease + Acute kidney injury",
+    "secondaryCode": "NG243",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Thyroid disorders",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      },
+      {
+        "title": "Adrenal insufficiency",
+        "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations"
+      },
+      {
+        "title": "Chronic kidney disease",
+        "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations"
+      },
+      {
+        "title": "Acute kidney injury",
+        "url": "https://www.nice.org.uk/guidance/ng148/chapter/recommendations"
+      }
+    ],
+    "objectives": "Thyroid tests, treatment monitoring, adrenal crisis; eGFR/ACR, AKI and sick-day advice",
+    "specialty": "Endocrine / renal",
+    "optional": false,
+    "minutes": 90
   },
   {
+    "primary": "RCGP AKT course",
+    "secondary": "Attend RCGP course; capture five weak areas and three exam techniques",
+    "primaryCode": "REVIEW",
+    "secondaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondaryUrl": "https://cks.nice.org.uk/",
     "date": "2026-12-08",
-    "primary": "Lower urinary tract infection",
-    "primaryCode": "NG109",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng109/chapter/recommendations",
-    "secondary": "Pyelonephritis",
-    "secondaryCode": "NG111",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng111/chapter/recommendations",
-    "target": 45
+    "target": 0,
+    "objectives": "Attend RCGP course; capture five weak areas and three exam techniques",
+    "specialty": "Course",
+    "optional": false,
+    "minutes": 0
   },
   {
     "date": "2026-12-09",
-    "primary": "Diabetes complications",
-    "primaryCode": "NG19",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng19/chapter/recommendations",
-    "secondary": "Obesity",
-    "secondaryCode": "NG246",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng246/chapter/recommendations",
-    "target": 30
+    "primary": "Lower urinary tract infection",
+    "primaryCode": "NG109",
+    "primaryUrl": "https://www.nice.org.uk/guidance/ng109/chapter/recommendations",
+    "secondary": "Pyelonephritis / Diabetes complications + Obesity",
+    "secondaryCode": "NG111",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/ng111/chapter/recommendations",
+    "target": 20,
+    "extraLinks": [
+      {
+        "title": "Lower urinary tract infection",
+        "url": "https://www.nice.org.uk/guidance/ng109/chapter/recommendations"
+      },
+      {
+        "title": "Pyelonephritis",
+        "url": "https://www.nice.org.uk/guidance/ng111/chapter/recommendations"
+      },
+      {
+        "title": "Diabetes complications",
+        "url": "https://www.nice.org.uk/guidance/ng19/chapter/recommendations"
+      },
+      {
+        "title": "Obesity",
+        "url": "https://www.nice.org.uk/guidance/ng246/chapter/recommendations"
+      }
+    ],
+    "objectives": "UTI antibiotics by population, pyelonephritis; diabetes complications and obesity",
+    "specialty": "Renal / endocrine",
+    "optional": false,
+    "minutes": 45
   },
   {
     "date": "2026-12-10",
     "primary": "Acute coronary syndrome",
     "primaryCode": "NG185",
     "primaryUrl": "https://www.nice.org.uk/guidance/ng185/chapter/recommendations",
-    "secondary": "Peripheral arterial disease",
+    "secondary": "Peripheral arterial disease / Syncope and ECGs + Confidence intervals",
     "secondaryCode": "CG147",
     "secondaryUrl": "https://www.nice.org.uk/guidance/cg147/chapter/recommendations",
-    "target": 30
+    "target": 20,
+    "extraLinks": [
+      {
+        "title": "Acute coronary syndrome",
+        "url": "https://www.nice.org.uk/guidance/ng185/chapter/recommendations"
+      },
+      {
+        "title": "Peripheral arterial disease",
+        "url": "https://www.nice.org.uk/guidance/cg147/chapter/recommendations"
+      },
+      {
+        "title": "Syncope and ECGs",
+        "url": "https://www.nice.org.uk/guidance/cg109/chapter/recommendations"
+      },
+      {
+        "title": "Confidence intervals",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      }
+    ],
+    "objectives": "ACS referral, PAD, syncope and ECG patterns; confidence intervals",
+    "specialty": "Cardiovascular",
+    "optional": false,
+    "minutes": 45
   },
   {
     "date": "2026-12-11",
-    "primary": "Low back pain",
-    "primaryCode": "NG59",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations",
-    "secondary": "Chronic primary pain",
-    "secondaryCode": "NG193",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng193/chapter/recommendations",
-    "target": 30
+    "primary": "Combined contraception and UKMEC",
+    "primaryCode": "FSRH",
+    "primaryUrl": "https://www.fsrh.org/",
+    "secondary": "Emergency contraception / Early pregnancy bleeding + Gestational diabetes",
+    "secondaryCode": "FSRH",
+    "secondaryUrl": "https://www.fsrh.org/",
+    "target": 20,
+    "extraLinks": [
+      {
+        "title": "Combined contraception and UKMEC",
+        "url": "https://www.fsrh.org/"
+      },
+      {
+        "title": "Emergency contraception",
+        "url": "https://www.fsrh.org/"
+      },
+      {
+        "title": "Early pregnancy bleeding",
+        "url": "https://www.nice.org.uk/guidance/ng126/chapter/recommendations"
+      },
+      {
+        "title": "Gestational diabetes",
+        "url": "https://www.nice.org.uk/guidance/ng3/chapter/recommendations"
+      }
+    ],
+    "objectives": "UKMEC, missed pills, emergency contraception, ectopic referral and GDM",
+    "specialty": "Obstetrics / gynaecology",
+    "optional": false,
+    "minutes": 45
   },
   {
     "date": "2026-12-12",
-    "primary": "Childhood limp",
-    "primaryCode": "CKS",
-    "primaryUrl": "https://cks.nice.org.uk/",
-    "secondary": "Septic arthritis",
+    "primary": "Dyspepsia",
+    "primaryCode": "CG184",
+    "primaryUrl": "https://www.nice.org.uk/guidance/cg184/chapter/recommendations",
+    "secondary": "H. pylori / Irritable bowel syndrome + Coeliac disease",
     "secondaryCode": "CKS",
     "secondaryUrl": "https://cks.nice.org.uk/",
-    "target": 55
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Dyspepsia",
+        "url": "https://www.nice.org.uk/guidance/cg184/chapter/recommendations"
+      },
+      {
+        "title": "H. pylori",
+        "url": "https://cks.nice.org.uk/"
+      },
+      {
+        "title": "Irritable bowel syndrome",
+        "url": "https://www.nice.org.uk/guidance/cg61/chapter/recommendations"
+      },
+      {
+        "title": "Coeliac disease",
+        "url": "https://www.nice.org.uk/guidance/ng20/chapter/recommendations"
+      }
+    ],
+    "objectives": "H pylori testing and PPI washout, dyspepsia red flags, IBS and coeliac testing",
+    "specialty": "Gastroenterology",
+    "optional": false,
+    "minutes": 90
   },
   {
     "date": "2026-12-13",
+    "primary": "Ulcerative colitis",
+    "primaryCode": "NG130",
+    "primaryUrl": "https://www.nice.org.uk/guidance/ng130/chapter/recommendations",
+    "secondary": "Crohn's disease / Suspected cancer + Breast and colorectal red flags / Constipation + Acute and chronic diarrhoea",
+    "secondaryCode": "NG129",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/ng129/chapter/recommendations",
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Ulcerative colitis",
+        "url": "https://www.nice.org.uk/guidance/ng130/chapter/recommendations"
+      },
+      {
+        "title": "Crohn's disease",
+        "url": "https://www.nice.org.uk/guidance/ng129/chapter/recommendations"
+      },
+      {
+        "title": "Suspected cancer",
+        "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations"
+      },
+      {
+        "title": "Breast and colorectal red flags",
+        "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations"
+      },
+      {
+        "title": "Constipation",
+        "url": "https://cks.nice.org.uk/"
+      },
+      {
+        "title": "Acute and chronic diarrhoea",
+        "url": "https://cks.nice.org.uk/"
+      }
+    ],
+    "objectives": "IBD flares, bowel symptoms, FIT and cancer referral criteria",
+    "specialty": "Gastroenterology",
+    "optional": false,
+    "minutes": 90
+  },
+  {
+    "date": "2026-12-14",
+    "primary": "Stroke and TIA",
+    "primaryCode": "NG128",
+    "primaryUrl": "https://www.nice.org.uk/guidance/ng128/chapter/recommendations",
+    "secondary": "Migraine / Epilepsy + Cranial nerve disorders",
+    "secondaryCode": "CG150",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations",
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Stroke and TIA",
+        "url": "https://www.nice.org.uk/guidance/ng128/chapter/recommendations"
+      },
+      {
+        "title": "Migraine",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations"
+      },
+      {
+        "title": "Epilepsy",
+        "url": "https://www.nice.org.uk/guidance/ng217/chapter/recommendations"
+      },
+      {
+        "title": "Cranial nerve disorders",
+        "url": "https://www.nice.org.uk/guidance/ng127/chapter/recommendations"
+      }
+    ],
+    "objectives": "TIA immediate management, migraine, seizure types and driving",
+    "specialty": "Neurology",
+    "optional": false,
+    "minutes": 90
+  },
+  {
+    "date": "2026-12-15",
     "primary": "Mixed consolidation",
     "primaryCode": "REVIEW",
     "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
     "secondary": "Statistics calculations",
     "secondaryCode": "STATS",
     "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "target": 55
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Mixed consolidation",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "Statistics calculations",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      }
+    ],
+    "objectives": "Mixed retrieval; ARR, RRR, NNT, confidence intervals and p-values",
+    "specialty": "Mixed / statistics",
+    "optional": false,
+    "minutes": 90
   },
   {
-    "date": "2026-12-14",
-    "primary": "Rheumatoid arthritis",
-    "primaryCode": "NG100",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng100/chapter/recommendations",
-    "secondary": "PMR and giant cell arteritis",
-    "secondaryCode": "CKS",
-    "secondaryUrl": "https://cks.nice.org.uk/",
-    "target": 45
-  },
-  {
-    "date": "2026-12-15",
-    "primary": "Osteoarthritis",
-    "primaryCode": "NG226",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations",
-    "secondary": "Gout",
-    "secondaryCode": "NG219",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng219/chapter/recommendations",
-    "target": 45
-  },
-  {
-    "date": "2026-12-16",
-    "primary": "Atopic eczema",
-    "primaryCode": "CG57",
-    "primaryUrl": "https://www.nice.org.uk/guidance/cg57/chapter/recommendations",
-    "secondary": "Impetigo",
-    "secondaryCode": "NG153",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng153/chapter/recommendations",
-    "target": 30
-  },
-  {
-    "date": "2026-12-17",
-    "primary": "Psoriasis",
-    "primaryCode": "CG153",
-    "primaryUrl": "https://www.nice.org.uk/guidance/cg153/chapter/recommendations",
-    "secondary": "Acne",
-    "secondaryCode": "NG198",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng198/chapter/recommendations",
-    "target": 30
-  },
-  {
-    "date": "2026-12-18",
-    "primary": "Shingles",
-    "primaryCode": "CKS",
-    "primaryUrl": "https://cks.nice.org.uk/",
-    "secondary": "Urticaria and angioedema",
-    "secondaryCode": "CKS",
-    "secondaryUrl": "https://cks.nice.org.uk/",
-    "target": 30
-  },
-  {
-    "date": "2026-12-19",
-    "primary": "Epilepsy",
-    "primaryCode": "NG217",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng217/chapter/recommendations",
-    "secondary": "Cranial nerve disorders",
-    "secondaryCode": "NG127",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng127/chapter/recommendations",
-    "target": 55
-  },
-  {
-    "date": "2026-12-20",
-    "primary": "Full timed mock 1",
-    "primaryCode": "MOCK",
-    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "secondary": "Initial answer review",
-    "secondaryCode": "REVIEW",
-    "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "target": 160
-  },
-  {
-    "date": "2026-12-21",
-    "primary": "Mock error review",
+    "primary": "Protected rest",
+    "secondary": "Travel day \u2014 no required revision",
     "primaryCode": "REVIEW",
+    "secondaryCode": "REVIEW",
     "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "secondary": "GMC confidentiality",
-    "secondaryCode": "GMC",
-    "secondaryUrl": "https://www.gmc-uk.org/professional-standards",
-    "target": 25
+    "secondaryUrl": "https://cks.nice.org.uk/",
+    "date": "2026-12-16",
+    "target": 0,
+    "objectives": "Travel day \u2014 no required revision",
+    "specialty": "Rest",
+    "optional": true,
+    "minutes": 0
   },
   {
+    "primary": "Targeted active recall",
+    "secondary": "Asthma diagnosis, AIR/MART, acute severity",
+    "primaryCode": "REVIEW",
+    "secondaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondaryUrl": "https://cks.nice.org.uk/",
+    "date": "2026-12-17",
+    "target": 10,
+    "objectives": "Asthma diagnosis, AIR/MART, acute severity",
+    "specialty": "Respiratory",
+    "optional": true,
+    "minutes": 20
+  },
+  {
+    "primary": "Targeted active recall",
+    "secondary": "Diabetes drug selection, HbA1c and foot referral",
+    "primaryCode": "REVIEW",
+    "secondaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondaryUrl": "https://cks.nice.org.uk/",
+    "date": "2026-12-18",
+    "target": 10,
+    "objectives": "Diabetes drug selection, HbA1c and foot referral",
+    "specialty": "Endocrine",
+    "optional": true,
+    "minutes": 20
+  },
+  {
+    "primary": "Targeted active recall",
+    "secondary": "Screening calculations and risk reduction",
+    "primaryCode": "REVIEW",
+    "secondaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondaryUrl": "https://cks.nice.org.uk/",
+    "date": "2026-12-19",
+    "target": 10,
+    "objectives": "Screening calculations and risk reduction",
+    "specialty": "Evidence-based practice",
+    "optional": true,
+    "minutes": 20
+  },
+  {
+    "primary": "Protected rest",
+    "secondary": "Family day \u2014 no required revision",
+    "primaryCode": "REVIEW",
+    "secondaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondaryUrl": "https://cks.nice.org.uk/",
+    "date": "2026-12-20",
+    "target": 0,
+    "objectives": "Family day \u2014 no required revision",
+    "specialty": "Rest",
+    "optional": true,
+    "minutes": 0
+  },
+  {
+    "primary": "Targeted active recall",
+    "secondary": "Menopause HRT, bleeding and contraception cautions",
+    "primaryCode": "REVIEW",
+    "secondaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondaryUrl": "https://cks.nice.org.uk/",
+    "date": "2026-12-21",
+    "target": 10,
+    "objectives": "Menopause HRT, bleeding and contraception cautions",
+    "specialty": "Gynaecology",
+    "optional": true,
+    "minutes": 20
+  },
+  {
+    "primary": "Targeted active recall",
+    "secondary": "AF anticoagulation and BP thresholds",
+    "primaryCode": "REVIEW",
+    "secondaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondaryUrl": "https://cks.nice.org.uk/",
     "date": "2026-12-22",
-    "primary": "Otitis media",
-    "primaryCode": "NG91",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng91/chapter/recommendations",
-    "secondary": "Sore throat",
-    "secondaryCode": "NG84",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng84/chapter/recommendations",
-    "target": 45
+    "target": 10,
+    "objectives": "AF anticoagulation and BP thresholds",
+    "specialty": "Cardiovascular",
+    "optional": true,
+    "minutes": 20
   },
   {
+    "primary": "Targeted active recall",
+    "secondary": "Consent, capacity and confidentiality scenarios",
+    "primaryCode": "REVIEW",
+    "secondaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondaryUrl": "https://cks.nice.org.uk/",
     "date": "2026-12-23",
-    "primary": "BPPV and vertigo",
-    "primaryCode": "CKS",
-    "primaryUrl": "https://cks.nice.org.uk/",
-    "secondary": "Hearing loss",
-    "secondaryCode": "NG98",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng98/chapter/recommendations",
-    "target": 30
+    "target": 10,
+    "objectives": "Consent, capacity and confidentiality scenarios",
+    "specialty": "Administration",
+    "optional": true,
+    "minutes": 20
   },
   {
+    "primary": "Protected rest",
+    "secondary": "Return travel \u2014 no required revision",
+    "primaryCode": "REVIEW",
+    "secondaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondaryUrl": "https://cks.nice.org.uk/",
     "date": "2026-12-24",
-    "primary": "Mental Capacity Act",
-    "primaryCode": "GOV",
-    "primaryUrl": "https://www.gov.uk/",
-    "secondary": "GMC consent",
-    "secondaryCode": "GMC",
-    "secondaryUrl": "https://www.gmc-uk.org/professional-standards",
-    "target": 30
+    "target": 0,
+    "objectives": "Return travel \u2014 no required revision",
+    "specialty": "Rest",
+    "optional": true,
+    "minutes": 0
   },
   {
+    "primary": "Protected rest",
+    "secondary": "Christmas / family recovery day",
+    "primaryCode": "REVIEW",
+    "secondaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondaryUrl": "https://cks.nice.org.uk/",
     "date": "2026-12-25",
-    "primary": "Red eye emergencies",
-    "primaryCode": "RCGP",
-    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/gp-curriculum/super-condensed-guides",
-    "secondary": "Glaucoma",
-    "secondaryCode": "NG81",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng81/chapter/recommendations",
-    "target": 30
+    "target": 0,
+    "objectives": "Christmas / family recovery day",
+    "specialty": "Rest",
+    "optional": true,
+    "minutes": 0
   },
   {
     "date": "2026-12-26",
-    "primary": "Age-related macular degeneration",
-    "primaryCode": "NG82",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng82/chapter/recommendations",
-    "secondary": "Cataracts",
-    "secondaryCode": "NG77",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng77/chapter/recommendations",
-    "target": 55
+    "primary": "Low back pain",
+    "primaryCode": "NG59",
+    "primaryUrl": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations",
+    "secondary": "Chronic primary pain / Childhood limp + Septic arthritis / Rheumatoid arthritis + PMR and giant cell arteritis / Osteoarthritis + Gout",
+    "secondaryCode": "NG193",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/ng193/chapter/recommendations",
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Low back pain",
+        "url": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations"
+      },
+      {
+        "title": "Chronic primary pain",
+        "url": "https://www.nice.org.uk/guidance/ng193/chapter/recommendations"
+      },
+      {
+        "title": "Childhood limp",
+        "url": "https://cks.nice.org.uk/"
+      },
+      {
+        "title": "Septic arthritis",
+        "url": "https://cks.nice.org.uk/"
+      },
+      {
+        "title": "Rheumatoid arthritis",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/recommendations"
+      },
+      {
+        "title": "PMR and giant cell arteritis",
+        "url": "https://cks.nice.org.uk/"
+      },
+      {
+        "title": "Osteoarthritis",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations"
+      },
+      {
+        "title": "Gout",
+        "url": "https://www.nice.org.uk/guidance/ng219/chapter/recommendations"
+      }
+    ],
+    "objectives": "Back pain red flags, childhood limp, inflammatory arthritis, GCA, OA and gout",
+    "specialty": "MSK",
+    "optional": false,
+    "minutes": 90
   },
   {
     "date": "2026-12-27",
-    "primary": "ENT and eye consolidation",
-    "primaryCode": "REVIEW",
-    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "secondary": "BNF interactions",
-    "secondaryCode": "BNF",
-    "secondaryUrl": "https://bnf.nice.org.uk/",
-    "target": 55
+    "primary": "Atopic eczema",
+    "primaryCode": "CG57",
+    "primaryUrl": "https://www.nice.org.uk/guidance/cg57/chapter/recommendations",
+    "secondary": "Impetigo / Psoriasis + Acne / Shingles + Urticaria and angioedema",
+    "secondaryCode": "NG153",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/ng153/chapter/recommendations",
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Atopic eczema",
+        "url": "https://www.nice.org.uk/guidance/cg57/chapter/recommendations"
+      },
+      {
+        "title": "Impetigo",
+        "url": "https://www.nice.org.uk/guidance/ng153/chapter/recommendations"
+      },
+      {
+        "title": "Psoriasis",
+        "url": "https://www.nice.org.uk/guidance/cg153/chapter/recommendations"
+      },
+      {
+        "title": "Acne",
+        "url": "https://www.nice.org.uk/guidance/ng198/chapter/recommendations"
+      },
+      {
+        "title": "Shingles",
+        "url": "https://cks.nice.org.uk/"
+      },
+      {
+        "title": "Urticaria and angioedema",
+        "url": "https://cks.nice.org.uk/"
+      }
+    ],
+    "objectives": "Eczema potency, impetigo, acne, psoriasis, shingles and angioedema",
+    "specialty": "Dermatology",
+    "optional": false,
+    "minutes": 90
   },
   {
     "date": "2026-12-28",
-    "primary": "Paediatric UTI",
-    "primaryCode": "NG224",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng224/chapter/recommendations",
-    "secondary": "Paediatric constipation",
-    "secondaryCode": "CG99",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/cg99/chapter/recommendations",
-    "target": 45
+    "primary": "Otitis media",
+    "primaryCode": "NG91",
+    "primaryUrl": "https://www.nice.org.uk/guidance/ng91/chapter/recommendations",
+    "secondary": "Sore throat / BPPV and vertigo + Hearing loss / ENT and eye consolidation + BNF interactions",
+    "secondaryCode": "NG84",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/ng84/chapter/recommendations",
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Otitis media",
+        "url": "https://www.nice.org.uk/guidance/ng91/chapter/recommendations"
+      },
+      {
+        "title": "Sore throat",
+        "url": "https://www.nice.org.uk/guidance/ng84/chapter/recommendations"
+      },
+      {
+        "title": "BPPV and vertigo",
+        "url": "https://cks.nice.org.uk/"
+      },
+      {
+        "title": "Hearing loss",
+        "url": "https://www.nice.org.uk/guidance/ng98/chapter/recommendations"
+      },
+      {
+        "title": "ENT and eye consolidation",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "BNF interactions",
+        "url": "https://bnf.nice.org.uk/"
+      }
+    ],
+    "objectives": "Otitis, sore throat scores, vertigo, hearing loss and interactions",
+    "specialty": "ENT",
+    "optional": false,
+    "minutes": 90
   },
   {
     "date": "2026-12-29",
-    "primary": "Hypertension in pregnancy",
-    "primaryCode": "NG133",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations",
-    "secondary": "Antenatal care",
-    "secondaryCode": "NG201",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng201/chapter/recommendations",
-    "target": 45
+    "primary": "Red eye emergencies",
+    "primaryCode": "RCGP",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/gp-curriculum/super-condensed-guides",
+    "secondary": "Glaucoma / Age-related macular degeneration + Cataracts",
+    "secondaryCode": "NG81",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/ng81/chapter/recommendations",
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Red eye emergencies",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/gp-curriculum/super-condensed-guides"
+      },
+      {
+        "title": "Glaucoma",
+        "url": "https://www.nice.org.uk/guidance/ng81/chapter/recommendations"
+      },
+      {
+        "title": "Age-related macular degeneration",
+        "url": "https://www.nice.org.uk/guidance/ng82/chapter/recommendations"
+      },
+      {
+        "title": "Cataracts",
+        "url": "https://www.nice.org.uk/guidance/ng77/chapter/recommendations"
+      }
+    ],
+    "objectives": "Painful red eye, acute glaucoma, AMD and cataract referral",
+    "specialty": "Eyes",
+    "optional": false,
+    "minutes": 90
   },
   {
     "date": "2026-12-30",
-    "primary": "Iron-deficiency anaemia",
-    "primaryCode": "CKS",
-    "primaryUrl": "https://cks.nice.org.uk/",
-    "secondary": "B12 and folate deficiency",
-    "secondaryCode": "CKS",
-    "secondaryUrl": "https://cks.nice.org.uk/",
-    "target": 30
+    "primary": "Paediatric UTI",
+    "primaryCode": "NG224",
+    "primaryUrl": "https://www.nice.org.uk/guidance/ng224/chapter/recommendations",
+    "secondary": "Paediatric constipation / Hypertension in pregnancy + Antenatal care",
+    "secondaryCode": "CG99",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/cg99/chapter/recommendations",
+    "target": 20,
+    "extraLinks": [
+      {
+        "title": "Paediatric UTI",
+        "url": "https://www.nice.org.uk/guidance/ng224/chapter/recommendations"
+      },
+      {
+        "title": "Paediatric constipation",
+        "url": "https://www.nice.org.uk/guidance/cg99/chapter/recommendations"
+      },
+      {
+        "title": "Hypertension in pregnancy",
+        "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations"
+      },
+      {
+        "title": "Antenatal care",
+        "url": "https://www.nice.org.uk/guidance/ng201/chapter/recommendations"
+      }
+    ],
+    "objectives": "Child UTI and constipation; antenatal care and pregnancy hypertension",
+    "specialty": "Paediatrics / obstetrics",
+    "optional": false,
+    "minutes": 45
   },
   {
     "date": "2026-12-31",
-    "primary": "Syncope and ECGs",
-    "primaryCode": "CG109",
-    "primaryUrl": "https://www.nice.org.uk/guidance/cg109/chapter/recommendations",
-    "secondary": "Confidence intervals",
-    "secondaryCode": "STATS",
-    "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "target": 30
+    "primary": "Iron-deficiency anaemia",
+    "primaryCode": "CKS",
+    "primaryUrl": "https://cks.nice.org.uk/",
+    "secondary": "B12 and folate deficiency / Adult sepsis + Anaphylaxis",
+    "secondaryCode": "CKS",
+    "secondaryUrl": "https://cks.nice.org.uk/",
+    "target": 20,
+    "extraLinks": [
+      {
+        "title": "Iron-deficiency anaemia",
+        "url": "https://cks.nice.org.uk/"
+      },
+      {
+        "title": "B12 and folate deficiency",
+        "url": "https://cks.nice.org.uk/"
+      },
+      {
+        "title": "Adult sepsis",
+        "url": "https://www.nice.org.uk/guidance/ng253/chapter/recommendations"
+      },
+      {
+        "title": "Anaphylaxis",
+        "url": "https://www.nice.org.uk/guidance/cg134/chapter/recommendations"
+      }
+    ],
+    "objectives": "Anaemia patterns, B12 replacement; adult sepsis and anaphylaxis",
+    "specialty": "Haematology / acute care",
+    "optional": false,
+    "minutes": 45
   },
   {
     "date": "2027-01-01",
-    "primary": "Adult sepsis",
-    "primaryCode": "NG253",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng253/chapter/recommendations",
-    "secondary": "Anaphylaxis",
-    "secondaryCode": "CG134",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/cg134/chapter/recommendations",
-    "target": 30
+    "primary": "Male lower urinary tract symptoms",
+    "primaryCode": "CG97",
+    "primaryUrl": "https://www.nice.org.uk/guidance/cg97/chapter/recommendations",
+    "secondary": "Prostate and testicular cancer / Parkinson's disease + Multiple sclerosis / Shoulder pain + Carpal tunnel syndrome",
+    "secondaryCode": "NG12",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations",
+    "target": 20,
+    "extraLinks": [
+      {
+        "title": "Male lower urinary tract symptoms",
+        "url": "https://www.nice.org.uk/guidance/cg97/chapter/recommendations"
+      },
+      {
+        "title": "Prostate and testicular cancer",
+        "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations"
+      },
+      {
+        "title": "Parkinson's disease",
+        "url": "https://www.nice.org.uk/guidance/ng71/chapter/recommendations"
+      },
+      {
+        "title": "Multiple sclerosis",
+        "url": "https://www.nice.org.uk/guidance/ng220/chapter/recommendations"
+      },
+      {
+        "title": "Shoulder pain",
+        "url": "https://cks.nice.org.uk/"
+      },
+      {
+        "title": "Carpal tunnel syndrome",
+        "url": "https://cks.nice.org.uk/"
+      }
+    ],
+    "objectives": "LUTS, prostate/testicular red flags, Parkinson\u2019s, MS, shoulder and CTS",
+    "specialty": "Urology / neurology / MSK",
+    "optional": false,
+    "minutes": 45
   },
   {
     "date": "2027-01-02",
-    "primary": "Self-harm",
-    "primaryCode": "NG225",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng225/chapter/recommendations",
-    "secondary": "Bipolar disorder",
-    "secondaryCode": "CG185",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
-    "target": 55
-  },
-  {
-    "date": "2027-01-03",
     "primary": "Full timed mock 2",
     "primaryCode": "MOCK",
     "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
     "secondary": "Initial answer review",
     "secondaryCode": "REVIEW",
     "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "target": 160
+    "target": 160,
+    "extraLinks": [
+      {
+        "title": "Full timed mock 2",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "Initial answer review",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      }
+    ],
+    "objectives": "Timed mock under current RCGP exam conditions; log domain scores",
+    "specialty": "Mock",
+    "optional": false,
+    "minutes": 120
   },
   {
-    "date": "2027-01-04",
+    "date": "2027-01-03",
     "primary": "Mock error review",
     "primaryCode": "REVIEW",
     "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "secondary": "ADHD",
+    "secondary": "ADHD / Mock error review + GMC confidentiality",
     "secondaryCode": "NG87",
     "secondaryUrl": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations",
-    "target": 40
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Mock error review",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "ADHD",
+        "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations"
+      },
+      {
+        "title": "Mock error review",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "GMC confidentiality",
+        "url": "https://www.gmc-uk.org/professional-standards"
+      }
+    ],
+    "objectives": "Review every incorrect or guessed answer; ADHD and confidentiality",
+    "specialty": "Mixed",
+    "optional": false,
+    "minutes": 90
   },
   {
-    "date": "2027-01-05",
-    "primary": "Male lower urinary tract symptoms",
-    "primaryCode": "CG97",
-    "primaryUrl": "https://www.nice.org.uk/guidance/cg97/chapter/recommendations",
-    "secondary": "Prostate and testicular cancer",
-    "secondaryCode": "NG12",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations",
-    "target": 45
-  },
-  {
-    "date": "2027-01-06",
-    "primary": "Parkinson's disease",
-    "primaryCode": "NG71",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng71/chapter/recommendations",
-    "secondary": "Multiple sclerosis",
-    "secondaryCode": "NG220",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng220/chapter/recommendations",
-    "target": 30
-  },
-  {
-    "date": "2027-01-07",
-    "primary": "Shoulder pain",
-    "primaryCode": "CKS",
-    "primaryUrl": "https://cks.nice.org.uk/",
-    "secondary": "Carpal tunnel syndrome",
-    "secondaryCode": "CKS",
-    "secondaryUrl": "https://cks.nice.org.uk/",
-    "target": 30
-  },
-  {
-    "date": "2027-01-08",
-    "primary": "VTE and DOAC revision",
-    "primaryCode": "NG158",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
-    "secondary": "Drug calculations",
-    "secondaryCode": "BNF",
-    "secondaryUrl": "https://bnf.nice.org.uk/",
-    "target": 30
-  },
-  {
-    "date": "2027-01-09",
-    "primary": "Immunisation schedule",
-    "primaryCode": "GREEN",
-    "primaryUrl": "https://www.gov.uk/government/collections/immunisation-against-infectious-disease-the-green-book",
-    "secondary": "Cervical screening",
-    "secondaryCode": "GOV",
-    "secondaryUrl": "https://www.gov.uk/",
-    "target": 55
-  },
-  {
-    "date": "2027-01-10",
-    "primary": "Statistics timed practice",
-    "primaryCode": "STATS",
-    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "secondary": "GP administration",
-    "secondaryCode": "RCGP",
-    "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/gp-curriculum/super-condensed-guides",
-    "target": 60
-  },
-  {
-    "date": "2027-01-11",
+    "date": "2027-01-04",
     "primary": "Endometriosis",
     "primaryCode": "NG73",
     "primaryUrl": "https://www.nice.org.uk/guidance/ng73/chapter/recommendations",
-    "secondary": "PCOS",
+    "secondary": "PCOS / HIV testing + Genital herpes and PID",
     "secondaryCode": "CKS",
     "secondaryUrl": "https://cks.nice.org.uk/",
-    "target": 45
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Endometriosis",
+        "url": "https://www.nice.org.uk/guidance/ng73/chapter/recommendations"
+      },
+      {
+        "title": "PCOS",
+        "url": "https://cks.nice.org.uk/"
+      },
+      {
+        "title": "HIV testing",
+        "url": "https://www.nice.org.uk/guidance/ng60/chapter/recommendations"
+      },
+      {
+        "title": "Genital herpes and PID",
+        "url": "https://www.bashh.org/"
+      }
+    ],
+    "objectives": "PCOS, endometriosis, HIV testing, herpes and PID",
+    "specialty": "Gynaecology / sexual health",
+    "optional": false,
+    "minutes": 90
   },
   {
-    "date": "2027-01-12",
-    "primary": "HIV testing",
-    "primaryCode": "NG60",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng60/chapter/recommendations",
-    "secondary": "Genital herpes and PID",
-    "secondaryCode": "BASHH",
-    "secondaryUrl": "https://www.bashh.org/",
-    "target": 45
-  },
-  {
-    "date": "2027-01-13",
-    "primary": "Fitness to drive",
-    "primaryCode": "DVLA",
-    "primaryUrl": "https://www.gov.uk/guidance/assessing-fitness-to-drive-a-guide-for-medical-professionals",
-    "secondary": "Death certification",
+    "date": "2027-01-05",
+    "primary": "Immunisation schedule",
+    "primaryCode": "GREEN",
+    "primaryUrl": "https://www.gov.uk/government/collections/immunisation-against-infectious-disease-the-green-book",
+    "secondary": "Cervical screening / Safeguarding + Autism and learning disability",
     "secondaryCode": "GOV",
     "secondaryUrl": "https://www.gov.uk/",
-    "target": 30
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Immunisation schedule",
+        "url": "https://www.gov.uk/government/collections/immunisation-against-infectious-disease-the-green-book"
+      },
+      {
+        "title": "Cervical screening",
+        "url": "https://www.gov.uk/"
+      },
+      {
+        "title": "Safeguarding",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/gp-curriculum/super-condensed-guides"
+      },
+      {
+        "title": "Autism and learning disability",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/gp-curriculum/super-condensed-guides"
+      }
+    ],
+    "objectives": "Vaccines, cervical screening, safeguarding, autism and learning disability",
+    "specialty": "Paediatrics / prevention",
+    "optional": false,
+    "minutes": 90
   },
   {
-    "date": "2027-01-14",
-    "primary": "Safeguarding",
-    "primaryCode": "RCGP",
-    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/gp-curriculum/super-condensed-guides",
-    "secondary": "Autism and learning disability",
-    "secondaryCode": "RCGP",
-    "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/gp-curriculum/super-condensed-guides",
-    "target": 30
+    "date": "2027-01-06",
+    "primary": "Mental Capacity Act",
+    "primaryCode": "GOV",
+    "primaryUrl": "https://www.gov.uk/",
+    "secondary": "GMC consent / Fitness to drive + Death certification",
+    "secondaryCode": "GMC",
+    "secondaryUrl": "https://www.gmc-uk.org/professional-standards",
+    "target": 20,
+    "extraLinks": [
+      {
+        "title": "Mental Capacity Act",
+        "url": "https://www.gov.uk/"
+      },
+      {
+        "title": "GMC consent",
+        "url": "https://www.gmc-uk.org/professional-standards"
+      },
+      {
+        "title": "Fitness to drive",
+        "url": "https://www.gov.uk/guidance/assessing-fitness-to-drive-a-guide-for-medical-professionals"
+      },
+      {
+        "title": "Death certification",
+        "url": "https://www.gov.uk/"
+      }
+    ],
+    "objectives": "Capacity, consent, DVLA, death certification and medical examiner process",
+    "specialty": "Administration",
+    "optional": false,
+    "minutes": 45
   },
   {
-    "date": "2027-01-15",
+    "date": "2027-01-07",
     "primary": "End-of-life care",
     "primaryCode": "NG31",
     "primaryUrl": "https://www.nice.org.uk/guidance/ng31/chapter/recommendations",
     "secondary": "Frailty and multimorbidity",
     "secondaryCode": "NG56",
     "secondaryUrl": "https://www.nice.org.uk/guidance/ng56/chapter/recommendations",
-    "target": 30
+    "target": 20,
+    "extraLinks": [
+      {
+        "title": "End-of-life care",
+        "url": "https://www.nice.org.uk/guidance/ng31/chapter/recommendations"
+      },
+      {
+        "title": "Frailty and multimorbidity",
+        "url": "https://www.nice.org.uk/guidance/ng56/chapter/recommendations"
+      }
+    ],
+    "objectives": "Palliative prescribing, frailty, multimorbidity and deprescribing",
+    "specialty": "Older adults",
+    "optional": false,
+    "minutes": 45
   },
   {
-    "date": "2027-01-16",
+    "date": "2027-01-08",
+    "primary": "Statistics timed practice",
+    "primaryCode": "STATS",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondary": "GP administration / VTE and DOAC revision + Drug calculations",
+    "secondaryCode": "RCGP",
+    "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/gp-curriculum/super-condensed-guides",
+    "target": 20,
+    "extraLinks": [
+      {
+        "title": "Statistics timed practice",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "GP administration",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/gp-curriculum/super-condensed-guides"
+      },
+      {
+        "title": "VTE and DOAC revision",
+        "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations"
+      },
+      {
+        "title": "Drug calculations",
+        "url": "https://bnf.nice.org.uk/"
+      }
+    ],
+    "objectives": "Timed statistics, drug calculations, DOAC safety and GP administration",
+    "specialty": "Statistics / administration",
+    "optional": false,
+    "minutes": 45
+  },
+  {
+    "date": "2027-01-09",
+    "primary": "Statistics comprehensive revision",
+    "primaryCode": "STATS",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondary": "Screening risk",
+    "secondaryCode": "STATS",
+    "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Statistics comprehensive revision",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "Screening risk",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      }
+    ],
+    "objectives": "Screening, study design, forest plots, CIs, p-values and risk calculations",
+    "specialty": "Evidence-based practice",
+    "optional": false,
+    "minutes": 90
+  },
+  {
+    "date": "2027-01-10",
+    "primary": "GP organisation and QOF",
+    "primaryCode": "GOV",
+    "primaryUrl": "https://www.gov.uk/",
+    "secondary": "Confidentiality",
+    "secondaryCode": "GMC",
+    "secondaryUrl": "https://www.gmc-uk.org/professional-standards",
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "GP organisation and QOF",
+        "url": "https://www.gov.uk/"
+      },
+      {
+        "title": "Confidentiality",
+        "url": "https://www.gmc-uk.org/professional-standards"
+      }
+    ],
+    "objectives": "QOF, practice organisation, complaints, confidentiality and records",
+    "specialty": "Administration",
+    "optional": false,
+    "minutes": 90
+  },
+  {
+    "date": "2027-01-11",
+    "primary": "BNF prescribing safety",
+    "primaryCode": "BNF",
+    "primaryUrl": "https://bnf.nice.org.uk/",
+    "secondary": "Drug allergies",
+    "secondaryCode": "CG183",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/cg183/chapter/recommendations",
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "BNF prescribing safety",
+        "url": "https://bnf.nice.org.uk/"
+      },
+      {
+        "title": "Drug allergies",
+        "url": "https://www.nice.org.uk/guidance/cg183/chapter/recommendations"
+      }
+    ],
+    "objectives": "Interactions, monitoring, allergies, renal dosing and pregnancy safety",
+    "specialty": "Prescribing",
+    "optional": false,
+    "minutes": 90
+  },
+  {
+    "date": "2027-01-12",
+    "primary": "Cancer referral thresholds",
+    "primaryCode": "NG12",
+    "primaryUrl": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations",
+    "secondary": "Neuro and paediatric red flags",
+    "secondaryCode": "NG127",
+    "secondaryUrl": "https://www.nice.org.uk/guidance/ng127/chapter/recommendations",
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Cancer referral thresholds",
+        "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations"
+      },
+      {
+        "title": "Neuro and paediatric red flags",
+        "url": "https://www.nice.org.uk/guidance/ng127/chapter/recommendations"
+      }
+    ],
+    "objectives": "Cancer referral thresholds and neurological/paediatric red flags",
+    "specialty": "Mixed",
+    "optional": false,
+    "minutes": 90
+  },
+  {
+    "date": "2027-01-13",
+    "primary": "Cardiovascular and endocrine recap",
+    "primaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondary": "Respiratory recap",
+    "secondaryCode": "REVIEW",
+    "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "target": 20,
+    "extraLinks": [
+      {
+        "title": "Cardiovascular and endocrine recap",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "Respiratory recap",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      }
+    ],
+    "objectives": "Cardiovascular, diabetes, thyroid and respiratory weak areas",
+    "specialty": "Mixed",
+    "optional": false,
+    "minutes": 45
+  },
+  {
+    "date": "2027-01-14",
+    "primary": "Two-week consolidation",
+    "primaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondary": "Prescribing interactions",
+    "secondaryCode": "BNF",
+    "secondaryUrl": "https://bnf.nice.org.uk/",
+    "target": 20,
+    "extraLinks": [
+      {
+        "title": "Two-week consolidation",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "Prescribing interactions",
+        "url": "https://bnf.nice.org.uk/"
+      }
+    ],
+    "objectives": "Mixed questions; review recurring prescribing errors",
+    "specialty": "Mixed",
+    "optional": false,
+    "minutes": 45
+  },
+  {
+    "date": "2027-01-15",
     "primary": "Full timed mock 3",
     "primaryCode": "MOCK",
     "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
     "secondary": "Initial answer review",
     "secondaryCode": "REVIEW",
     "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "target": 160
+    "target": 160,
+    "extraLinks": [
+      {
+        "title": "Full timed mock 3",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "Initial answer review",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      }
+    ],
+    "objectives": "Full timed mock under current RCGP conditions",
+    "specialty": "Mock",
+    "optional": false,
+    "minutes": 120
+  },
+  {
+    "primary": "Targeted active recall",
+    "secondary": "Catch-up buffer or rest; review weakest topic and five recall prompts",
+    "primaryCode": "REVIEW",
+    "secondaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondaryUrl": "https://cks.nice.org.uk/",
+    "date": "2027-01-16",
+    "target": 40,
+    "objectives": "Catch-up buffer or rest; review weakest topic and five recall prompts",
+    "specialty": "Mixed",
+    "optional": false,
+    "minutes": 90
   },
   {
     "date": "2027-01-17",
@@ -657,57 +1326,91 @@
     "secondary": "Two weakest topics",
     "secondaryCode": "REVIEW",
     "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "target": 40
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Full mock analysis",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "Two weakest topics",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      }
+    ],
+    "objectives": "Analyse mock by domain; redo incorrect questions without notes",
+    "specialty": "Mixed",
+    "optional": false,
+    "minutes": 90
   },
   {
-    "date": "2027-01-18",
-    "primary": "Statistics comprehensive revision",
-    "primaryCode": "STATS",
-    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "secondary": "Screening risk",
-    "secondaryCode": "STATS",
-    "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "target": 40
-  },
-  {
-    "date": "2027-01-19",
-    "primary": "GP organisation and QOF",
-    "primaryCode": "GOV",
-    "primaryUrl": "https://www.gov.uk/",
-    "secondary": "Confidentiality",
-    "secondaryCode": "GMC",
-    "secondaryUrl": "https://www.gmc-uk.org/professional-standards",
-    "target": 50
-  },
-  {
-    "date": "2027-01-20",
-    "primary": "BNF prescribing safety",
-    "primaryCode": "BNF",
-    "primaryUrl": "https://bnf.nice.org.uk/",
-    "secondary": "Drug allergies",
-    "secondaryCode": "CG183",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/cg183/chapter/recommendations",
-    "target": 40
-  },
-  {
-    "date": "2027-01-21",
-    "primary": "Cancer referral thresholds",
-    "primaryCode": "NG12",
-    "primaryUrl": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations",
-    "secondary": "Neuro and paediatric red flags",
-    "secondaryCode": "NG127",
-    "secondaryUrl": "https://www.nice.org.uk/guidance/ng127/chapter/recommendations",
-    "target": 40
-  },
-  {
-    "date": "2027-01-22",
-    "primary": "Cardiovascular and endocrine recap",
+    "primary": "Targeted active recall",
+    "secondary": "Target lowest clinical domain from mock; revisit source guidance",
     "primaryCode": "REVIEW",
-    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "secondary": "Respiratory recap",
     "secondaryCode": "REVIEW",
-    "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "target": 40
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondaryUrl": "https://cks.nice.org.uk/",
+    "date": "2027-01-18",
+    "target": 40,
+    "objectives": "Target lowest clinical domain from mock; revisit source guidance",
+    "specialty": "Weakest clinical domain",
+    "optional": false,
+    "minutes": 90
+  },
+  {
+    "primary": "Targeted active recall",
+    "secondary": "Target second-lowest domain; review errors and red flags",
+    "primaryCode": "REVIEW",
+    "secondaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondaryUrl": "https://cks.nice.org.uk/",
+    "date": "2027-01-19",
+    "target": 40,
+    "objectives": "Target second-lowest domain; review errors and red flags",
+    "specialty": "Weak clinical domain",
+    "optional": false,
+    "minutes": 90
+  },
+  {
+    "primary": "Targeted active recall",
+    "secondary": "Statistics timed questions and error correction",
+    "primaryCode": "REVIEW",
+    "secondaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondaryUrl": "https://cks.nice.org.uk/",
+    "date": "2027-01-20",
+    "target": 20,
+    "objectives": "Statistics timed questions and error correction",
+    "specialty": "Evidence-based practice",
+    "optional": false,
+    "minutes": 45
+  },
+  {
+    "primary": "Targeted active recall",
+    "secondary": "Professional administration scenarios and prescribing safety",
+    "primaryCode": "REVIEW",
+    "secondaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondaryUrl": "https://cks.nice.org.uk/",
+    "date": "2027-01-21",
+    "target": 20,
+    "objectives": "Professional administration scenarios and prescribing safety",
+    "specialty": "Administration",
+    "optional": false,
+    "minutes": 45
+  },
+  {
+    "primary": "Targeted active recall",
+    "secondary": "Mixed clinical questions; revisit asthma and diabetes errors",
+    "primaryCode": "REVIEW",
+    "secondaryCode": "REVIEW",
+    "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
+    "secondaryUrl": "https://cks.nice.org.uk/",
+    "date": "2027-01-22",
+    "target": 20,
+    "objectives": "Mixed clinical questions; revisit asthma and diabetes errors",
+    "specialty": "Mixed",
+    "optional": false,
+    "minutes": 45
   },
   {
     "date": "2027-01-23",
@@ -717,7 +1420,21 @@
     "secondary": "Error review",
     "secondaryCode": "REVIEW",
     "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "target": 100
+    "target": 100,
+    "extraLinks": [
+      {
+        "title": "100-question timed simulation",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "Error review",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      }
+    ],
+    "objectives": "100-question timed simulation; review guesses and errors",
+    "specialty": "Mixed",
+    "optional": false,
+    "minutes": 90
   },
   {
     "date": "2027-01-24",
@@ -727,7 +1444,21 @@
     "secondary": "Top recurring errors",
     "secondaryCode": "REVIEW",
     "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "target": 35
+    "target": 40,
+    "extraLinks": [
+      {
+        "title": "Statistics and administration final check",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "Top recurring errors",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      }
+    ],
+    "objectives": "Final statistics and administration check; recurring errors",
+    "specialty": "Mixed",
+    "optional": false,
+    "minutes": 90
   },
   {
     "date": "2027-01-25",
@@ -737,6 +1468,20 @@
     "secondary": "Exam logistics and rest",
     "secondaryCode": "REVIEW",
     "secondaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
-    "target": 15
+    "target": 0,
+    "extraLinks": [
+      {
+        "title": "Light recall only",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      },
+      {
+        "title": "Exam logistics and rest",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing"
+      }
+    ],
+    "objectives": "Light recall, exam logistics, sleep; no new topics",
+    "specialty": "Rest",
+    "optional": true,
+    "minutes": 0
   }
 ]
