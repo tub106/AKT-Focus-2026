@@ -536,7 +536,7 @@
     "objectives": "Travel day \u2014 no required revision",
     "specialty": "Rest",
     "optional": true,
-    "minutes": 0
+    "minutes": 15
   },
   {
     "primary": "Targeted active recall",
@@ -546,11 +546,11 @@
     "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
     "secondaryUrl": "https://cks.nice.org.uk/",
     "date": "2026-12-17",
-    "target": 10,
+    "target": 5,
     "objectives": "Asthma diagnosis, AIR/MART, acute severity",
     "specialty": "Respiratory",
     "optional": true,
-    "minutes": 20
+    "minutes": 15
   },
   {
     "primary": "Targeted active recall",
@@ -560,11 +560,11 @@
     "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
     "secondaryUrl": "https://cks.nice.org.uk/",
     "date": "2026-12-18",
-    "target": 10,
+    "target": 5,
     "objectives": "Diabetes drug selection, HbA1c and foot referral",
     "specialty": "Endocrine",
     "optional": true,
-    "minutes": 20
+    "minutes": 15
   },
   {
     "primary": "Targeted active recall",
@@ -574,11 +574,11 @@
     "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
     "secondaryUrl": "https://cks.nice.org.uk/",
     "date": "2026-12-19",
-    "target": 10,
+    "target": 5,
     "objectives": "Screening calculations and risk reduction",
     "specialty": "Evidence-based practice",
     "optional": true,
-    "minutes": 20
+    "minutes": 15
   },
   {
     "primary": "Protected rest",
@@ -592,7 +592,7 @@
     "objectives": "Family day \u2014 no required revision",
     "specialty": "Rest",
     "optional": true,
-    "minutes": 0
+    "minutes": 15
   },
   {
     "primary": "Targeted active recall",
@@ -602,11 +602,11 @@
     "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
     "secondaryUrl": "https://cks.nice.org.uk/",
     "date": "2026-12-21",
-    "target": 10,
+    "target": 5,
     "objectives": "Menopause HRT, bleeding and contraception cautions",
     "specialty": "Gynaecology",
     "optional": true,
-    "minutes": 20
+    "minutes": 15
   },
   {
     "primary": "Targeted active recall",
@@ -616,11 +616,11 @@
     "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
     "secondaryUrl": "https://cks.nice.org.uk/",
     "date": "2026-12-22",
-    "target": 10,
+    "target": 5,
     "objectives": "AF anticoagulation and BP thresholds",
     "specialty": "Cardiovascular",
     "optional": true,
-    "minutes": 20
+    "minutes": 15
   },
   {
     "primary": "Targeted active recall",
@@ -630,11 +630,11 @@
     "primaryUrl": "https://www.rcgp.org.uk/mrcgp-exams/applied-knowledge-test/akt-preparing",
     "secondaryUrl": "https://cks.nice.org.uk/",
     "date": "2026-12-23",
-    "target": 10,
+    "target": 5,
     "objectives": "Consent, capacity and confidentiality scenarios",
     "specialty": "Administration",
     "optional": true,
-    "minutes": 20
+    "minutes": 15
   },
   {
     "primary": "Protected rest",
